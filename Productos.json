@@ -1,0 +1,17 @@
+[
+{
+"nombre":"Smart Heater",
+"temperatura":"45°C",
+"estado":"Activo"
+},
+{
+"nombre":"Hydro Heater Pro",
+"temperatura":"50°C",
+"estado":"Encendido"
+},
+{
+"nombre":"Boiler SmartEco",
+"temperatura":"40°C",
+"estado":"Ahorro de energía"
+}
+]
